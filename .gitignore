@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+transcript*.txt
+transcript*.json
+.ipynb_checkpoints/
